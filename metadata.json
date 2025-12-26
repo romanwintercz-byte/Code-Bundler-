@@ -1,0 +1,5 @@
+{
+  "name": "Code Bundler & Studio Aggregator",
+  "description": "A professional tool for developers to bundle an entire project codebase into a single, LLM-optimized text file for use in Google AI Studio or other AI assistants.",
+  "requestFramePermissions": []
+}
